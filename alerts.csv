@@ -1,0 +1,10 @@
+timestamp,device,sensor,value,alert
+2026-12-01T09:03:20,pump-01,temperature_c,89.42,LIMIT: temperature_c 89.42 above max 85
+2026-12-01T09:03:20,pump-01,temperature_c,89.42,JUMP: temperature_c changed 29.48 since last reading (allowed 10)
+2026-12-01T09:03:25,pump-01,temperature_c,58.53,JUMP: temperature_c changed 30.89 since last reading (allowed 10)
+2026-12-01T09:05:50,pump-02,pressure_bar,0.92,LIMIT: pressure_bar 0.92 below min 2.0
+2026-12-01T09:05:50,pump-02,pressure_bar,0.92,JUMP: pressure_bar changed 3.76 since last reading (allowed 1.5)
+2026-12-01T09:05:55,pump-02,pressure_bar,4.6,JUMP: pressure_bar changed 3.68 since last reading (allowed 1.5)
+2026-12-01T09:08:20,boiler-01,temperature_c,104.75,LIMIT: temperature_c 104.75 above max 85
+2026-12-01T09:08:20,boiler-01,temperature_c,104.75,JUMP: temperature_c changed 29.61 since last reading (allowed 10)
+2026-12-01T09:08:25,boiler-01,temperature_c,75.15,JUMP: temperature_c changed 29.60 since last reading (allowed 10)

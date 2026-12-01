@@ -1,0 +1,4 @@
+{
+"temperature_c": {"min": 20, "max": 85, "max_jump": 10},
+"pressure_bar": {"min": 2.0, "max": 8.0, "max_jump": 1.5}
+}
