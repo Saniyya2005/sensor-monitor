@@ -1,6 +1,7 @@
 # Sensor Monitor: a small device-monitoring demo
 
 A small Python project that simulates readings from industrial devices, checks them against rules, logs alerts, and draws a dashboard. It is a learning project, built to practise digital-systems basics: specification, testing, documentation and security thinking. It is not connected to real hardware.
+
 **How this was built:** I built this project with AI assistance (Claude). I then ran it myself, traced through `check_reading`, `run_checks` and `simulate.py`, and tested a configuration change (max temperature 85 to 80) to see how the alerts responded. All data is simulated.
 
 ![Dashboard](dashboard.png)
