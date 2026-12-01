@@ -1,6 +1,7 @@
 # Sensor Monitor: a small device-monitoring demo
 
 A small Python project that simulates readings from industrial devices, checks them against rules, logs alerts, and draws a dashboard. It is a learning project, built to practise digital-systems basics: specification, testing, documentation and security thinking. It is not connected to real hardware.
+**How this was built:** I built this project with AI assistance (Claude). I then ran it myself, traced through `check_reading`, `run_checks` and `simulate.py`, and tested a configuration change (max temperature 85 to 80) to see how the alerts responded. All data is simulated.
 
 ![Dashboard](dashboard.png)
 
@@ -52,3 +53,4 @@ Real control systems need these; this demo only describes them:
 - Rules are fixed thresholds. Next step: add a trend rule (for example, a rolling average) to catch slow drifts.
 - Output is a static chart. Next step: a live dashboard.
 - A recovery back to normal also triggers a JUMP alert. Next step: suppress alerts that only report a return to normal.
+- The tests use fixed values and do not read `config.json`, so a wrong threshold in the config would not be caught by them.
